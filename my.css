@@ -1,0 +1,278 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.nav-bar li{
+   padding: px;
+    list-style-type: none;
+    text-decoration: none;
+    margin-left: -1rem;
+    padding-left: -1rem;
+    
+     margin-top: 2rem;
+  }
+  .nav-bar{
+   
+  margin-top: 4rem;
+    width: 260px;
+    /* background-color: #fff; */
+    background-color: rgb(0, 167, 116);
+    /* padding-bottom: 10%; */
+    overflow-y: scroll;
+    height: 600px;
+   
+    
+    
+    /* padding-top: 3rem; */
+  }
+  
+/* .nav-bar.submenu li :hover{
+  transform: translateX(10px);
+  height: 5rem;
+  background-color: rgb(184, 243, 225);
+  border-left: 1px solid black;
+  border-radius: 15px;
+  
+  
+} */
+
+li a:hover {
+   height: 3rem;
+  /* height: 120px; Height on hover */
+  
+  background-color: rgba(134, 236, 205, 0.153);
+  padding-bottom: 0.6rem;
+  padding-top: 0.6rem;
+  padding-left: 1rem;
+  transform: translateX(2px);
+  /* transition: all 0.2s ease-in-out; */
+  /* border-radius: 20px; Border radius on hover */
+}
+li a{
+ 
+  width: 12rem;
+  position:static;
+  border-radius: 8px;
+  margin-left:0.2rem;
+  list-style-type: none;
+  display: block;
+  color: white;
+  padding: 5px;
+  /* transition: all 0.3s ease; */
+  /* padding: 10px 16px; */
+  text-decoration: none;
+  
+}
+
+
+
+.nav-header {
+    box-shadow: 0 2px 5px black;
+    background-color: rgba(0, 167, 116);
+    color: white;
+    position:fixed;
+    width: 260px;
+    height: 4.5rem;
+    display: inline-flex;
+    align-items: center;
+    /* width: 170px;
+    height: 10%; */
+
+
+}
+
+/* li a:hover:not(.active) {
+    background-color: aquamarine ;
+    color: w */
+
+
+
+ .content-area{ 
+      
+          /* background-color: whitesmoke; 
+          margin-bottom: 4rem; 
+          padding: 4rem;
+          margin-left: -10rem;
+          margin-right: 1rem;
+          margin-top: 1rem;
+          float: right; */
+        /* padding: 20px;
+        border: 0px solid black; 
+        margin: 23px;
+        box-shadow: 0 2px 5px black;
+        border-radius: 10px;
+        background-color:white;
+        padding: 1rem;
+        height: 237px;
+        width: 58.5%;
+        margin-top: 6px; */
+        
+
+    } 
+    .third{
+      margin-top: -5rem;
+        padding: 20px; 
+        margin: 20px;
+        box-shadow: 0 2px 5px black;
+        border-radius: 10px;
+        background-color:white;
+
+       /* height: 15rem; */
+       width: 45rem;
+
+        float: left; 
+        /* margin-right: 1rem;  */
+        margin-left: -0.5rem;  
+        margin-bottom: 3rem;
+        
+        margin-top: -15px;
+        font-family: Arial, Helvetica, sans-serif;
+        
+    }
+    
+    .header{
+        background-color: white;
+        padding: 15px;
+        width: 100%; 
+        margin-top: 4px;  
+    } 
+    .paid .pin{
+      border: 1px; 
+      font-size: small; 
+      padding-right: 0.5rem; 
+      padding-left: 0.5rem; 
+      border-radius: 15px; 
+      background-color: rgba(60, 179, 114, 0.826); 
+      color: white;
+      text-decoration: none;
+      padding-top: 3px;
+      padding-bottom: 3px;
+
+    }
+   .payment-icon .icon-box {
+    align-items: center;
+    width: 20px;
+    padding: 15px;
+    height: 15px;
+    border: 0px ;
+    border-radius: 10px;
+    background-color:  rgba(2, 95, 7, 0.285);
+    float: right;
+    text-decoration: none;
+    
+  } 
+   .payment-icon {
+    display: flex;
+    margin-left: -2px;
+  }
+  
+  .icon-box {
+    display: flex;
+    justify-content: center;
+    color: rgb(17, 17, 17);
+  } 
+
+    .Payments-status{ 
+        
+        padding: 20px;
+        border: 0px solid black;
+       
+        margin: 23px;
+        padding-right: -6rem;
+         box-shadow: 0 2px 5px black; 
+        border-radius: 10px;
+         background-color:white;  
+        /* padding: 1rem; */
+        height: 237px;
+       width: 15rem; 
+        margin-top: -18rem; 
+        /* border: 2px solid black;   */
+        float: right; 
+        margin-right: -9rem;
+        /* margin-left: 20px; */
+
+   } 
+
+     .back-ground {
+      /* margin-top: -5rem; */
+        padding: 20px; 
+        margin: 30px;
+        box-shadow: 0 2px 5px black;
+        border-radius: 10px;
+        background-color:white;
+       height: 15rem;
+        float: left; 
+        /* margin-right: 1rem;  */
+        /* margin-left: -3.5rem;   */
+        margin-bottom: 3rem;
+        margin-top: 6rem;
+        /* margin-top: -15px; */
+        margin-left: -0.5rem;
+        
+        font-family: Arial, Helvetica, sans-serif;
+        
+    } 
+    .image{
+        
+         box-shadow: 0 2px 5px black;
+    } 
+
+     .child1 {
+        background-color:  rgb(247, 243, 243);
+        height: 4rem;
+        width: 10rem;
+        border-radius: 5px;
+        padding: 4px;
+        margin: 4px;
+        float: right;
+        margin-top: -70px;
+        padding-top: 10px;
+    } 
+
+      .child2 {
+        background-color:  rgb(247, 243, 243);
+        height: 4rem;
+        width: 10rem;
+        border-radius: 5px;
+         padding: 4px;
+        margin: 4px;
+        float: right;
+        padding-top: 5px;
+    } 
+
+      .child3 {
+        background-color:  rgb(247, 243, 243);
+        height: 4rem;
+        width: 10rem;
+        border-radius: 5px;
+        padding: 4px;
+        margin: 4px;
+        margin-top: -70px;
+        float: right;
+    
+    } 
+
+      .child4 {
+        background-color:  rgb(247, 243, 243);
+        height: 4rem;
+        width: 10rem;
+        border-radius: 5px;
+         padding: 4px;
+        margin: 4px;
+        float: right;
+        margin-left: 1rem;
+    } 
+    
+    #mat-no {
+        margin-left: 60px;
+    }
+
+  
+
+     .hr-line {
+        border: 1px solid rgba(114, 107, 107, 0.5);
+    }
+    
+.student-info.hr-line {
+        border: 1px solid rgba(237, 232, 232, 0.5);
+    }
